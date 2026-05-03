@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "title": "Study algorithms",
+        "completed": true
+    },
+    {
+        "id": 2,
+        "title": "Read clean code",
+        "completed": false
+    }
+]
